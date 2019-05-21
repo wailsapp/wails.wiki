@@ -1,6 +1,7 @@
 
 2019-05-22 **v0.14.7-pre**
 * New projects are built automatically when initialised
+* Go 1.12 is now a minimum requirement
 
 2019-05-21 **v0.14.6-pre**
 * Hotfix for module dependency issue
