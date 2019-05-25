@@ -1,4 +1,10 @@
 
+2019-05-29 **v0.14.9-pre**
+* Vuetify project template 🎉
+
+2019-05-29 **v0.14.8-pre**
+* Updated Ubuntu npm install command
+
 2019-05-22 **v0.14.7-pre**
 * New projects are built automatically when initialised
 * Go 1.12 is now a minimum requirement
