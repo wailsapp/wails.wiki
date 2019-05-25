@@ -1,4 +1,13 @@
 
+
+
+2019-05-29 **v0.14.11-pre**
+* Windows fix for spinner
+
+
+2019-05-29 **v0.14.10-pre**
+* Windows fix for Vuetify
+
 2019-05-29 **v0.14.9-pre**
 * Vuetify project template 🎉
 
