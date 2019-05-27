@@ -1,9 +1,12 @@
 
+**develop**
+* Arch Linux detection without lsb-release
+
+***
 
 
 2019-05-29 **v0.14.11-pre**
 * Windows fix for spinner
-
 
 2019-05-29 **v0.14.10-pre**
 * Windows fix for Vuetify
