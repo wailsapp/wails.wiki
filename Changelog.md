@@ -1,6 +1,7 @@
 
 **develop**
 * Arch Linux detection without lsb-release
+* Removed deprecated methods for dealing with JS/CSS in the backend
 
 ***
 
