@@ -1,10 +1,11 @@
 
 **develop**
+
+2019-06-18 **v0.16.0**
+* React template FTW! - Thanks [admin_3.exe](https://github.com/bh90210)!
+* Updated contributors
 * Arch Linux detection without lsb-release
 * Removed deprecated methods for dealing with JS/CSS in the backend
-
-***
-
 
 2019-05-29 **v0.14.11-pre**
 * Windows fix for spinner
