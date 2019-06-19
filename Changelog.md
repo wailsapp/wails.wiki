@@ -1,6 +1,10 @@
 
 **develop**
 
+2019-06-19 **v0.16.1-pre**
+* Browser Methods: OpenURL() and OpenFile()
+* React Template Fix
+
 2019-06-18 **v0.16.0**
 * React template FTW! - Thanks [admin_3.exe](https://github.com/bh90210)!
 * Updated contributors
