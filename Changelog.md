@@ -1,6 +1,10 @@
 
 **develop**
 
+* Unified Runtime Api (updated JS runtime)
+  * events -> Events (on -> On, emit -> Emit)
+  * log -> Log (info -> Info, debug -> Debug, etc)
+
 2019-06-19 **v0.16.1-pre**
 * Browser Methods: OpenURL() and OpenFile()
 * React Template Fix
