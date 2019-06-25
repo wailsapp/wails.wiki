@@ -1,6 +1,13 @@
 
 **develop**
 
+2019-06-25 **v0.16.3-pre**
+* Debian Support
+
+2019-06-25 **v0.16.2-pre**
+* Feature: Submit distribution support requests when unsupported distribution detected
+* Fix bug relating to Linux distribution detection
+
 * Unified Runtime Api (updated JS runtime)
   * events -> Events (on -> On, emit -> Emit)
   * log -> Log (info -> Info, debug -> Debug, etc)
