@@ -1,5 +1,11 @@
+*NOTE: This can be a little our of date at times!*
 
 **develop**
+
+2019-07-07 **v0.17.2-pre**
+
+* Fedora Support
+* Gentoo Support
 
 2019-06-25 **v0.16.3-pre**
 * Debian Support
