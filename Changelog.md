@@ -2,6 +2,9 @@
 
 **develop**
 
+* New runtime module
+* New backend module
+
 2019-07-07 **v0.17.2-pre**
 
 * Fedora Support
