@@ -5,6 +5,9 @@
 * New runtime module
 * New backend module
 
+2019-07-29 **v0.17.7-pre**
+* Removed lsb detection
+
 2019-07-07 **v0.17.2-pre**
 
 * Fedora Support
