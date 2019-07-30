@@ -1,9 +1,19 @@
-*NOTE: This can be a little our of date at times!*
+*NOTE: This can be a little out of date at times!*
 
 **develop**
 
-* New runtime module
-* New backend module
+2019-07-31 **v0.17.8-pre**
+This version brings you:
+  * Better detection of Linux distributions - Thanks admin_3.exe!
+    * CentOS should now work.
+    * Updated help messages
+  * Better environment reports when using wails issue - Thanks admin_3.exe!
+    * Addition of GCC, Node & NPM versions
+  * New Javascript runtime module
+    * May be used instead of accessing window.wails directly
+    * Provides code completion in the IDE
+    * Completely refactored to use webpack & babel
+    * Improved IE9 support
 
 2019-07-29 **v0.17.7-pre**
 * Removed lsb detection
