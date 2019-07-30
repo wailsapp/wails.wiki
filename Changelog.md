@@ -2,7 +2,10 @@
 
 **develop**
 
-2019-07-31 **v0.17.8-pre**
+2019-07-31 **v0.17.9-pre**
+  * Hotfix: git bash support
+
+019-07-31 **v0.17.8-pre**
 This version brings you:
   * Better detection of Linux distributions - Thanks admin_3.exe!
     * CentOS should now work.
