@@ -2,6 +2,16 @@
 
 **develop**
 
+2019-08-10 **v0.17.12-pre**
+  * Linux Distribution DB
+  * Linux Mint support
+
+2019-08-05 **v0.17.11-pre**
+  * Parrot distribution support
+
+2019-07-31 **v0.17.10-pre**
+  * Hotfix: Wails issue improvements
+
 2019-07-31 **v0.17.9-pre**
   * Hotfix: git bash support
 
