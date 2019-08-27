@@ -1,6 +1,11 @@
 *NOTE: This can be a little out of date at times!*
 
 **develop**
+  * Elementary Support
+
+2019-08-26 **v0.17.13-pre**
+  * Void Linux Support
+  * Misc bug fixes
 
 2019-08-10 **v0.17.12-pre**
   * Linux Distribution DB
