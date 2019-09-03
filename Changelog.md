@@ -1,6 +1,7 @@
 *NOTE: This can be a little out of date at times!*
 
 **develop**
+2019-09-02 **v0.17.14-pre**
   * Kali Linux support
   * Elementary Support
 
