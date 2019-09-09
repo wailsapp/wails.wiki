@@ -2,6 +2,8 @@
 
 **develop**
 
+  * Moved wails-react-scripts to @wailsapp/wails-react-scripts
+
 2019-09-02 **v0.17.14-pre**
   * Kali Linux support
   * Elementary Support
