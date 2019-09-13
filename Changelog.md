@@ -2,6 +2,8 @@
 
 **develop**
 
+2019-09-14 **v0.17.15-pre**
+  * KDE Neon support
   * Moved wails-react-scripts to @wailsapp/wails-react-scripts
 
 2019-09-02 **v0.17.14-pre**
