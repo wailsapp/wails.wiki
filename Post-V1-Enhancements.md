@@ -16,3 +16,4 @@ This is a list of things we will be looking at post v1 release:
 * [Plain HTML/JS/CSS template](https://github.com/wailsapp/wails/issues/170)
 * [Typescript declaration file](https://github.com/wailsapp/wails/issues/160)
 * [Support different dialogs](https://github.com/wailsapp/wails/issues/158)
+* [Look at Vue router](https://github.com/wailsapp/wails/issues/150)
