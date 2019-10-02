@@ -10,7 +10,7 @@ This is a list of things we will be looking at post v1 release:
   * [Look at Cross Compilation Options](https://github.com/wailsapp/wails/issues/76)
   * [Bundling in Linux](https://github.com/wailsapp/wails/issues/2)
 
-Runtime - enhance!
+* Runtime - enhance!
   * [Support different dialogs](https://github.com/wailsapp/wails/issues/158)
 
 * Templates - enhance!
