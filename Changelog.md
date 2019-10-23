@@ -1,6 +1,7 @@
 *NOTE: This can be a little out of date at times!*
 
 **develop**
+  * Fix: Force install of frontend modules when `node_modules` doesn't exist
 
 2019-09-14 **v0.17.15-pre**
   * KDE Neon support
