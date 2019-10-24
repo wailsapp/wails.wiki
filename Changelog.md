@@ -2,6 +2,8 @@
 
 **develop**
   * Fix: Force install of frontend modules when `node_modules` doesn't exist
+  * Fix: Asian fonts on Windows
+  * Feat: Experimental migrate command for migrating <v1.0.0 projects to latest
 
 2019-09-14 **v0.17.15-pre**
   * KDE Neon support
