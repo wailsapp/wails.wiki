@@ -15,7 +15,7 @@ This is a list of things we will be looking at post v1 release:
 
 - [ ] Templates - enhance!
   - [ ] [Flutter](https://github.com/wailsapp/wails/issues/246)
-  - [ ] [Update Vuetify to v2](https://github.com/wailsapp/wails/issues/226)
+  - [X] [Update Vuetify to v2](https://github.com/wailsapp/wails/issues/226)
   - [ ] [Clojure Template](https://github.com/wailsapp/wails/issues/214)
   - [ ] [Nuxt support](https://github.com/wailsapp/wails/issues/180)
   - [ ] [Plain HTML/JS/CSS template](https://github.com/wailsapp/wails/issues/170)
@@ -24,4 +24,4 @@ This is a list of things we will be looking at post v1 release:
 
 - [ ] Environment - enhance!
   - [ ] [Support IDE configs](https://github.com/wailsapp/wails/issues/241) - Generate IDE project settings for your favourite editor
-  - [ ] [Typescript declaration file](https://github.com/wailsapp/wails/issues/160)
+  - [X] [Typescript declaration file for Runtime](https://github.com/wailsapp/wails/issues/160)
