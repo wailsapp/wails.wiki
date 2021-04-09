@@ -5,3 +5,5 @@ This is a developer only wiki. For user documentation and information, please se
 * The latest [Changelog](Changelog)
 * [Post V1 Enhancements](Post-V1-Enhancements)
 * [Cross Compilation Support](Cross-Compilation-support)
+
+Want to help with V2? Check [this out](Helping-with-V2).
