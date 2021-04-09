@@ -24,8 +24,21 @@ Version 2 has the following improvements from v1:
     - Context Menus
     - Events
     - Logging
+  - Hugely simplified API to create your app
+    - Only 2 methods: `CreateApp()` and `Run()`
+    - Rich application config
+  - Experimental typescript generator
+    - Generates typescript definitions for structs that are used in bound methods
   - AMD64, ARM64 & Universal binary support for Macs (thanks to the support of [Mat Ryer](https://github.com/matryer))
+  - Linux dependency discovery
+    - Auto-discovers the package manager and determines the dependencies needed to build Wails apps
   - "Bring your own logger" 
+  - Menus have a particularly rich API as seen in [xbar](https://xbarapp.com)
+
+Differences to version 1:
+  
+  - `project.json` -> `wails.json` 
+  - Only structs may now be bound 
 
 We are also aiming (but not promising) to support the following features:
 
@@ -46,11 +59,31 @@ We are also aiming (but not promising) to support the following features:
 
 # Helping with v2
 
+There are a number of ways to help:
+
+  - Testing Mac
+    - Please open bugs with the "[v2]" prefix in the issue title
+  - Porting Templates
+    - Currently, only the vanilla JS template is available
+  - Testing / Developing the typescript functionality
+    - This is very much WIP
+    - Code is in `v2/pkg/parser`
+    - The aim is to generate typescript at build time that contains:
+      - Struct definitions
+      - Full backend API for the project's bound structs 
+  - Windows Port
+  - Linux Port
+  - Documentation
+    - This is one of the biggest ones! We've been toying with the idea of using a different documentation system so this has lagged behind. If you have any suggestions, please let us know!
+
+Coding is being done on the `v2-alpha` branch with some historical linux code in the `v2-linux` branch (VERY out of date). PRs should be made to this branch.
+    
 ## Mac
 
 If you are interested in trying out v2 for Mac, do the following:
   - Clone the Wails repository
-  - `cd wails/v2/cmd/wails` 
+  - Change to the `v2-alpha` branch
+  - `cd v2/cmd/wails` 
   - `go install`
   - Create a project using `wails init`
 
