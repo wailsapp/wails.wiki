@@ -65,6 +65,7 @@ There are a number of ways to help:
     - Please open bugs with the "[v2]" prefix in the issue title
   - Porting Templates
     - Currently, only the vanilla JS template is available
+    - There is a preference to using [vite](https://vitejs.dev) for development
   - Testing / Developing the typescript functionality
     - This is very much WIP
     - Code is in `v2/pkg/parser`
