@@ -94,10 +94,15 @@ The CLI is very similar to v1, however there is no "interactive" commands - ever
 
 If you would *really* like to contribute, then please consider helping with the runtime audit tracked in [this ticket](https://github.com/wailsapp/wails/issues/665). There have been many updates to the API, some of which have not been implemented in JS (and perhaps shouldn't be - menus?). 
 
+
+## MacOS
+
+  - Currently being ported/merged from the xbar branch
+  - Anyone familiar with Objective-C should get in touch
+
 ## Windows 
 
-  - We are looking for C/C++ coders familiar with Windows APIs and preferably have some experience with the Webview2 control from Microsoft.
-
+  - The Beta of Windows is now out! https://wails.io
 
 ## Linux
 
