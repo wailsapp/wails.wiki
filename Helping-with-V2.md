@@ -1,3 +1,5 @@
+NOTE: This is somewhat out of date
+
 # Introduction
 
 Version 2 of Wails is a huge forward step for the project and aims to make Wails more of an Electron clone - as well as the usual main window, you have the ability to create Application Menus, Context Menus, Dialogs, Tray Menus (those things in the menu/taskbar), Notifications as well as a wealth of window controls (size restrictions, centre, place, etc). There are also platform specific helpers such as "Start at Login" on Mac. This level of functionality is no small undertaking! [xbar](https://xbarapp.com) has generated a lot of interest in Wails, especially version 2 so this document aims to keep everyone informed of where we are at, what's supported etc.
